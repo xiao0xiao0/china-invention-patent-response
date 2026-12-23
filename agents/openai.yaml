@@ -1,0 +1,4 @@
+interface:
+  display_name: "中国发明专利回复"
+  short_description: "分析审查意见、组织证据并形成可提交的中国发明专利逐点答复"
+  default_prompt: "使用 $china-invention-patent-response 分析本次中国发明专利审查意见，并形成证据充分、边界清楚的逐点答复。"
